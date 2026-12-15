@@ -64,6 +64,10 @@ python scripts/jobkorea_talent_search.py --keyword "백엔드 Python" --work-are
 | Saramin | 브라우저 워크플로(`references/channels.md`) | 기업회원 로그인/2FA(수동) | 한국 인재풀, 필터 풍부 | 스크립트 없음, 유료 열람/제안은 사용자 확인 |
 | Daangn(참고) | 문서 참고 | - | 지역 현장직/단기 알바 | 메인 파이프라인 아님 |
 
+## 가벼운 보조판: recruiting-aside
+
+검색 없이 `config` / `evaluate` / `render`만 수행하는 경량 보조 스킬입니다. 토큰·계정이 필요 없고, 후보가 이미 손에 있거나 가볍게 체험할 때 사용하세요. 자세한 내용: [aside/recruiting-aside/README.md](aside/recruiting-aside/README.md).
+
 ## 안전/법적 요약
 - 공개 정보 기반 1차 shortlist만. 연락처 수집/자동 발송/우회 금지.
 - 유료 열람·마스킹 해제·연락처 확인·제안 발송·지원 제출·결제는 **사용자 명시적 확인** 후에만(에이전트 대행 금지).

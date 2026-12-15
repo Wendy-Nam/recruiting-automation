@@ -1,0 +1,32 @@
+{
+  "_note": "JobKorea/Saramin 등 비LinkedIn 채널 예시. 비LinkedIn 후보는 source와 url을 반드시 포함한다(LinkedIn id로 URL 조립 금지). id는 채널 식별자(rNo 등) 사용 가능. 이 예시는 templates/config.example.json의 fin 포지션과 함께 렌더된다.",
+  "top_picks": {
+    "fin": "김OO(제조업 재무 9년, 결산·외감 대응)"
+  },
+  "positions": {
+    "fin": [
+      {
+        "id": "123456789",
+        "source": "jobkorea",
+        "url": "https://www.jobkorea.co.kr/corp/person/find/resume/view?rNo=123456789",
+        "name": "김OO",
+        "grade": "추천",
+        "company": "OO전자(마스킹)",
+        "likelihood": "중",
+        "reason": [
+          "<b>필수(결산·외감):</b> 제조업 법인 결산/외부감사 대응 9년(공개 요약 기준)",
+          "<b>우대(제조업):</b> 전자부품 제조 원가/관리회계 경험 표기"
+        ],
+        "career": [
+          "OO전자 재무/회계 (2019–현재, 마스킹)",
+          "△△부품 회계 (2016–2019, 마스킹)",
+          "관심사: 판단 불가(목록 기반)"
+        ],
+        "notes": [
+          "목록 기반 1차 shortlist(상세 이력/연락처 미확인)",
+          "이직 의향/연봉/거주지: 미확인"
+        ]
+      }
+    ]
+  }
+}

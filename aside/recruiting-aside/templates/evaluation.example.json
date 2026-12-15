@@ -1,0 +1,32 @@
+{
+  "_note": "에이전트가 out/<pos>_digest.txt를 읽고 작성. id = LinkedIn publicIdentifier(또는 채널 식별자). 비LinkedIn(JobKorea/Saramin) 후보는 source('jobkorea'|'saramin')와 url(전체 프로필 URL) 필수 — JobKorea rNo를 id에 넣고 LinkedIn URL 조립 금지. LinkedIn은 source 생략 가능(기본 linkedin), url 생략 시 id로 조립. 등급 순서(추천→검토→참고), 등급 안 공고 부합도 순. 마크업은 <b>만 허용.",
+  "top_picks": {
+    "fin": "홍길동(OO정밀 재무팀장, 외감·세무조정 12년)",
+    "hr": "김예시(OO금속 생산직 노무)"
+  },
+  "positions": {
+    "fin": [
+      {
+        "id": "gildong-hong-123abc",
+        "name": "홍길동",
+        "grade": "추천",
+        "company": "OO정밀",
+        "likelihood": "중",
+        "reason": [
+          "<b>필수(결산·외감):</b> 12년간 매년 외부감사·법인세 세무조정 담당",
+          "<b>우대(제조업):</b> 현 OO정밀(부품 제조) 재무팀장"
+        ],
+        "career": [
+          "OO정밀 재무팀장 (2021–현재)",
+          "△△산업 회계 (2014–21)",
+          "관심사: 판단 불가(활동 적음)"
+        ],
+        "notes": [
+          "현 직장 5년차, 이전 이직 주기 3–5년",
+          "원가관리 실무 깊이는 미확인"
+        ]
+      }
+    ],
+    "hr": []
+  }
+}
