@@ -1,0 +1,6 @@
+# Optional dependencies only.
+# Core scripts (search_linkedin.py, render_report.py, validate_config.py, jobkorea_talent_*.py, common.py)
+# use Python stdlib only — no pip install required.
+#
+# Optional: only needed for scripts/make_history_xlsx.py (history workbook generator)
+openpyxl>=3.1
