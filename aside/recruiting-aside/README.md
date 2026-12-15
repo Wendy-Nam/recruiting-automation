@@ -55,7 +55,7 @@ python3 scripts/render_report.py templates/config.example.json templates/evaluat
 - 라이선스: MIT (`../../LICENSE` 참고). 본 키트의 NOTICE도 함께 확인하세요: `../../NOTICE.md`.
 
 복사/파생된 파일(본 키트 원본 기준):
-- 스크립트(헤더 주석 추가, 그 외 코드 동일): `scripts/common.py`, `scripts/jobkorea_talent_models.py`, `scripts/jobkorea_talent_parse.py`, `scripts/jobkorea_talent_search_condition.py`, `scripts/jobkorea_talent_search.py`, `scripts/make_history_xlsx.py`, `scripts/render_report.py`, `scripts/search_linkedin.py`, `scripts/validate_config.py`
+- 스크립트(헤더 주석 추가, 그 외 코드 동일): `scripts/common.py`, `scripts/render_report.py`, `scripts/validate_config.py`
 - 템플릿(원본 그대로): `templates/config.example.json`, `templates/evaluation.example.json`, `templates/evaluation-jobkorea.example.json`
 - 레퍼런스(원본 기반): `references/scoring-rubric.md`
 
