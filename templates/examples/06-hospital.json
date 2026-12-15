@@ -1,0 +1,91 @@
+{
+  "company": {
+    "name": "OO종합병원",
+    "type": "nonprofit",
+    "size_band": "300-999",
+    "industry_note": "종합병원, 병상 400개, 직원 약 900명",
+    "work_location": "경기 수원"
+  },
+  "report": {
+    "greeting": "안녕하세요, 이번 주 병원 운영 직군 후보를 공유드립니다.",
+    "subject_template": "[{month}월 {week}주차] {positions} 후보 자동추천 - {count}명",
+    "font_stack": "'Pretendard','맑은 고딕','Malgun Gothic',Arial,sans-serif",
+    "history_sheet_url": "https://<회사>.sharepoint.com/... (후보이력 엑셀 공유 링크)",
+    "footer": "본 메일은 공개 프로필/공개 목록 기반으로 자동 작성되었으며, 연봉·거주지·지원 가능성은 추정입니다. 후보 개인정보가 포함되어 있으니 외부 공유를 삼가 주세요.<br>의료기관 채용 절차 및 자격 확인은 내부 규정에 따릅니다. 문의: 총무인사팀",
+    "per_position_target": 20
+  },
+  "recipients": {
+    "to_env": "RECRUIT_TO",
+    "cc_env": "RECRUIT_CC",
+    "_note": "실제 주소는 .env에 세미콜론(;) 구분으로. config에는 적지 않는다."
+  },
+  "search_defaults": {
+    "locations": [
+      "Gyeonggi, South Korea",
+      "Seoul, South Korea",
+      "Incheon, South Korea"
+    ],
+    "yearsOfExperienceIds": [
+      "3",
+      "4",
+      "5"
+    ],
+    "industry_ids": [
+      "14"
+    ],
+    "broad_pages": 1,
+    "industry_pages": 1
+  },
+  "positions": [
+    {
+      "key": "nurse_admin",
+      "title": "간호행정/병동운영",
+      "channels": [
+        "jobkorea",
+        "saramin"
+      ],
+      "color_dark": "#4F6A7A",
+      "color_light": "#F0F4F7",
+      "color_line": "#D9E4EA",
+      "jd_line": "필수: 간호사 면허 기반 병동/외래 운영 5년+ · 우대: 수간호사/파트장, 병원 인증(JCI/인증평가), 교육/스케줄 운영",
+      "must": [
+        "간호사 면허 기반 임상/운영 경력 5년 이상",
+        "병동 또는 외래 운영 경험"
+      ],
+      "preferred": [
+        "수간호사/파트장 경험",
+        "의료기관 인증평가 대응",
+        "교육/근무표/인력 운영"
+      ],
+      "min_years": 5,
+      "max_years": 20,
+      "search_query": "간호행정 수간호사 병동운영 간호파트장 병원",
+      "function_ids": []
+    },
+    {
+      "key": "admin",
+      "title": "원무/보험청구",
+      "channels": [
+        "jobkorea",
+        "saramin"
+      ],
+      "color_dark": "#6A5A4F",
+      "color_light": "#F6F2EF",
+      "color_line": "#E7DDD8",
+      "jd_line": "필수: 원무/보험청구 3년+ · 우대: 종합병원, 심사/청구, EMR 운영, CS 응대",
+      "must": [
+        "원무 또는 보험청구 3년 이상",
+        "건강보험 청구/심사 실무"
+      ],
+      "preferred": [
+        "종합병원 근무 경험",
+        "EMR/OCS 운영",
+        "외래/입원 원무 CS"
+      ],
+      "min_years": 3,
+      "max_years": 15,
+      "search_query": "원무 보험청구 병원행정 심사청구 EMR",
+      "function_ids": []
+    }
+  ]
+}

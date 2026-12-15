@@ -1,0 +1,87 @@
+{
+  "company": {
+    "name": "(주)그로스하우스",
+    "type": "for-profit",
+    "size_band": "10-49",
+    "industry_note": "퍼포먼스 마케팅 에이전시, 직원 20명",
+    "work_location": "서울 마포"
+  },
+  "report": {
+    "greeting": "안녕하세요, 이번 주 마케팅 실무 후보를 공유드립니다.",
+    "subject_template": "[{month}월 {week}주차] {positions} 후보 자동추천 - {count}명",
+    "font_stack": "'Pretendard','맑은 고딕','Malgun Gothic',Arial,sans-serif",
+    "history_sheet_url": "https://<회사>.sharepoint.com/... (후보이력 엑셀 공유 링크)",
+    "footer": "본 메일은 공개 목록/공개 프로필 기반으로 자동 작성되었으며, 연봉·거주지·지원 가능성은 추정입니다. 후보 개인정보가 포함되어 있으니 외부 공유를 삼가 주세요.<br>매주 목요일 오전 발송 · 문의: 대표/운영",
+    "per_position_target": 20
+  },
+  "recipients": {
+    "to_env": "RECRUIT_TO",
+    "cc_env": "RECRUIT_CC",
+    "_note": "실제 주소는 .env에 세미콜론(;) 구분으로. config에는 적지 않는다."
+  },
+  "search_defaults": {
+    "locations": [
+      "Seoul, South Korea"
+    ],
+    "yearsOfExperienceIds": [
+      "2",
+      "3",
+      "4"
+    ],
+    "industry_ids": [
+      "80"
+    ],
+    "broad_pages": 1,
+    "industry_pages": 1
+  },
+  "positions": [
+    {
+      "key": "marketer",
+      "title": "퍼포먼스 마케터",
+      "channels": [
+        "jobkorea"
+      ],
+      "color_dark": "#4C5F7A",
+      "color_light": "#F0F3F7",
+      "color_line": "#DCE4EE",
+      "jd_line": "필수: 퍼포먼스 마케팅 2년+, 광고 집행/리포트 · 우대: 에이전시 경험, Meta/Google/네이버, 리드/커머스 캠페인",
+      "must": [
+        "퍼포먼스 마케팅 2년 이상",
+        "광고 매체 집행 및 성과 리포트 경험"
+      ],
+      "preferred": [
+        "에이전시/다계정 운영",
+        "Meta/Google/네이버 검색광고",
+        "리드젠/커머스 캠페인"
+      ],
+      "min_years": 2,
+      "max_years": 8,
+      "search_query": "퍼포먼스마케터 디지털마케터 광고운영 Meta Google Ads",
+      "function_ids": []
+    },
+    {
+      "key": "ae",
+      "title": "AE/마케팅 PM",
+      "channels": [
+        "jobkorea"
+      ],
+      "color_dark": "#6A5B45",
+      "color_light": "#F6F3EE",
+      "color_line": "#E7E0D6",
+      "jd_line": "필수: 광고/마케팅 프로젝트 운영 2년+, 클라이언트 커뮤니케이션 · 우대: 에이전시 AE, 제안서/보고서, 복수 프로젝트 관리",
+      "must": [
+        "마케팅 프로젝트 운영 2년 이상",
+        "클라이언트 커뮤니케이션 경험"
+      ],
+      "preferred": [
+        "에이전시 AE 경험",
+        "제안서/성과보고서 작성",
+        "복수 캠페인 일정 관리"
+      ],
+      "min_years": 2,
+      "max_years": 9,
+      "search_query": "AE 광고대행사 마케팅PM 캠페인운영 클라이언트",
+      "function_ids": []
+    }
+  ]
+}

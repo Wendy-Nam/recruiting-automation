@@ -1,0 +1,102 @@
+{
+  "company": {
+    "name": "Example Labs, Inc.",
+    "type": "for-profit",
+    "size_band": "10-49",
+    "industry_note": "Global remote-first developer tools startup, ~35 people",
+    "work_location": "Remote (Global, APAC-friendly hours)"
+  },
+  "report": {
+    "greeting": "Hi team, sharing this week's candidate shortlist.",
+    "subject_template": "[Week {week}, {month}/{week}] {positions} candidates - LinkedIn {count}",
+    "font_stack": "'Pretendard','맑은 고딕','Malgun Gothic',Arial,sans-serif",
+    "history_sheet_url": "https://<회사>.sharepoint.com/... (후보이력 엑셀 공유 링크)",
+    "footer": "This report is based on public LinkedIn profiles. Compensation, location, and likelihood are estimates. Contains candidate personal data - do not share externally.<br>Weekly sourcing run · Contact: Hiring Ops",
+    "per_position_target": 20
+  },
+  "recipients": {
+    "to_env": "RECRUIT_TO",
+    "cc_env": "RECRUIT_CC",
+    "_note": "실제 주소는 .env에 세미콜론(;) 구분으로. config에는 적지 않는다."
+  },
+  "search_defaults": {
+    "locations": [
+      "United States",
+      "Canada",
+      "United Kingdom",
+      "Germany",
+      "Singapore",
+      "South Korea",
+      "India"
+    ],
+    "yearsOfExperienceIds": [
+      "3",
+      "4",
+      "5"
+    ],
+    "industry_ids": [
+      "4",
+      "96"
+    ],
+    "broad_pages": 2,
+    "industry_pages": 1
+  },
+  "positions": [
+    {
+      "key": "devrel",
+      "title": "Developer Advocate",
+      "channels": [
+        "linkedin"
+      ],
+      "color_dark": "#365C6B",
+      "color_light": "#EEF4F6",
+      "color_line": "#D7E5EA",
+      "jd_line": "Must: 3+ years in developer advocacy/DevRel or developer education, strong technical writing/demos · Nice: OSS, API/SDK products, community growth, remote async",
+      "must": [
+        "3+ years in DevRel/developer advocacy or developer education",
+        "Technical writing and demo-building ability"
+      ],
+      "preferred": [
+        "Open-source community experience",
+        "API/SDK product experience",
+        "Community growth/metrics",
+        "Remote async collaboration"
+      ],
+      "min_years": 3,
+      "max_years": 12,
+      "search_query": "\"developer advocate\" OR DevRel OR \"developer relations\" OR \"developer educator\" API SDK",
+      "function_ids": [
+        "8",
+        "15"
+      ]
+    },
+    {
+      "key": "fullstack",
+      "title": "Senior Full-Stack Engineer",
+      "channels": [
+        "linkedin"
+      ],
+      "color_dark": "#4E5D45",
+      "color_light": "#F2F5F0",
+      "color_line": "#DEE6DA",
+      "jd_line": "Must: 5+ years full-stack engineering, TypeScript/React/Node or Python · Nice: developer tools, early-stage startup, cloud infra, product ownership",
+      "must": [
+        "5+ years full-stack engineering experience",
+        "Production experience with TypeScript/React/Node or Python"
+      ],
+      "preferred": [
+        "Developer tools product experience",
+        "Early-stage startup ownership",
+        "Cloud infrastructure (AWS/GCP)",
+        "Strong product sense"
+      ],
+      "min_years": 5,
+      "max_years": 15,
+      "search_query": "\"full stack engineer\" OR \"senior software engineer\" TypeScript React Node Python developer tools",
+      "function_ids": [
+        "8",
+        "13"
+      ]
+    }
+  ]
+}

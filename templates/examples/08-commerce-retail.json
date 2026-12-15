@@ -1,0 +1,98 @@
+{
+  "company": {
+    "name": "(주)데일리무드",
+    "type": "for-profit",
+    "size_band": "50-299",
+    "industry_note": "D2C 커머스/리테일, 직원 120명",
+    "work_location": "서울 강남"
+  },
+  "report": {
+    "greeting": "안녕하세요, 이번 주 커머스 성장 직군 후보를 공유드립니다.",
+    "subject_template": "[{month}월 {week}주차] {positions} 후보 자동추천 - {count}명",
+    "font_stack": "'Pretendard','맑은 고딕','Malgun Gothic',Arial,sans-serif",
+    "history_sheet_url": "https://<회사>.sharepoint.com/... (후보이력 엑셀 공유 링크)",
+    "footer": "본 메일은 공개 프로필/공개 목록 기반으로 자동 작성되었으며, 연봉·거주지·지원 가능성은 추정입니다. 후보 개인정보가 포함되어 있으니 외부 공유를 삼가 주세요.<br>매주 화요일 오전 발송 · 문의: Growth팀",
+    "per_position_target": 20
+  },
+  "recipients": {
+    "to_env": "RECRUIT_TO",
+    "cc_env": "RECRUIT_CC",
+    "_note": "실제 주소는 .env에 세미콜론(;) 구분으로. config에는 적지 않는다."
+  },
+  "search_defaults": {
+    "locations": [
+      "Seoul, South Korea",
+      "Gyeonggi, South Korea"
+    ],
+    "yearsOfExperienceIds": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "industry_ids": [
+      "27",
+      "84"
+    ],
+    "broad_pages": 2,
+    "industry_pages": 1
+  },
+  "positions": [
+    {
+      "key": "md",
+      "title": "MD/상품기획",
+      "channels": [
+        "jobkorea",
+        "linkedin"
+      ],
+      "color_dark": "#7A4E48",
+      "color_light": "#F8F2F1",
+      "color_line": "#ECDDDC",
+      "jd_line": "필수: MD/상품기획 3년+, 카테고리 수익관리 · 우대: D2C/패션/리빙, 발주/재고/마진 관리, 브랜드 협업",
+      "must": [
+        "MD 또는 상품기획 3년 이상",
+        "카테고리 매출/마진 관리 경험"
+      ],
+      "preferred": [
+        "D2C/이커머스 경험",
+        "발주/재고/입점 운영",
+        "브랜드/공급사 협업"
+      ],
+      "min_years": 3,
+      "max_years": 12,
+      "search_query": "MD 상품기획 머천다이저 이커머스 커머스",
+      "function_ids": [
+        "15",
+        "18"
+      ]
+    },
+    {
+      "key": "performance",
+      "title": "퍼포먼스 마케터",
+      "channels": [
+        "jobkorea",
+        "linkedin"
+      ],
+      "color_dark": "#3E6B5C",
+      "color_light": "#EFF5F3",
+      "color_line": "#D8E8E2",
+      "jd_line": "필수: 퍼포먼스 마케팅 3년+, ROAS/CAC 관리 · 우대: 커머스, Meta/Google Ads, 데이터 분석(GA4/SQL)",
+      "must": [
+        "퍼포먼스 마케팅 3년 이상",
+        "ROAS/CAC 등 성과 지표 운영 경험"
+      ],
+      "preferred": [
+        "커머스/D2C 성장 경험",
+        "Meta/Google Ads 집행",
+        "GA4/SQL 기반 분석"
+      ],
+      "min_years": 3,
+      "max_years": 10,
+      "search_query": "퍼포먼스마케터 performance marketing 그로스마케터 ROAS Meta Ads",
+      "function_ids": [
+        "15",
+        "20"
+      ]
+    }
+  ]
+}

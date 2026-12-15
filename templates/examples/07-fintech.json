@@ -1,0 +1,94 @@
+{
+  "company": {
+    "name": "(주)페이브릿지",
+    "type": "for-profit",
+    "size_band": "50-299",
+    "industry_note": "핀테크 스케일업, 결제/송금 서비스, 직원 180명",
+    "work_location": "서울 여의도"
+  },
+  "report": {
+    "greeting": "안녕하세요, 이번 주 리스크/컴플라이언스 후보를 공유드립니다.",
+    "subject_template": "[{month}월 {week}주차] {positions} 후보 자동추천 - 링크드인 {count}명",
+    "font_stack": "'Pretendard','맑은 고딕','Malgun Gothic',Arial,sans-serif",
+    "history_sheet_url": "https://<회사>.sharepoint.com/... (후보이력 엑셀 공유 링크)",
+    "footer": "본 메일은 LinkedIn 공개 프로필을 바탕으로 자동 작성되었으며, 연봉·거주지·지원 가능성은 추정입니다. 후보 개인정보가 포함되어 있으니 외부 공유를 삼가 주세요.<br>금융규제/보안 관련 경력은 사실 확인이 필요합니다. 문의: People Ops",
+    "per_position_target": 20
+  },
+  "recipients": {
+    "to_env": "RECRUIT_TO",
+    "cc_env": "RECRUIT_CC",
+    "_note": "실제 주소는 .env에 세미콜론(;) 구분으로. config에는 적지 않는다."
+  },
+  "search_defaults": {
+    "locations": [
+      "Seoul, South Korea"
+    ],
+    "yearsOfExperienceIds": [
+      "3",
+      "4",
+      "5"
+    ],
+    "industry_ids": [
+      "43",
+      "44"
+    ],
+    "broad_pages": 2,
+    "industry_pages": 1
+  },
+  "positions": [
+    {
+      "key": "compliance",
+      "title": "컴플라이언스 매니저",
+      "channels": [
+        "linkedin"
+      ],
+      "color_dark": "#3F5673",
+      "color_light": "#EFF3F7",
+      "color_line": "#D8E3EE",
+      "jd_line": "필수: 금융/핀테크 컴플라이언스 5년+, 법규 모니터링/내부통제 · 우대: 전자금융업, FDS/AML, 금융당국 대응",
+      "must": [
+        "금융 또는 핀테크 컴플라이언스 5년 이상",
+        "법규 모니터링 및 내부통제 경험"
+      ],
+      "preferred": [
+        "전자금융업/지급결제 경험",
+        "FDS/AML/KYC",
+        "금융당국 검사/보고 대응"
+      ],
+      "min_years": 5,
+      "max_years": 15,
+      "search_query": "컴플라이언스 OR compliance OR AML OR 자금세탁방지 OR 내부통제 fintech",
+      "function_ids": [
+        "10",
+        "12"
+      ]
+    },
+    {
+      "key": "risk",
+      "title": "리스크 관리 매니저",
+      "channels": [
+        "linkedin"
+      ],
+      "color_dark": "#6B4E3D",
+      "color_light": "#F7F2EF",
+      "color_line": "#E8DDD7",
+      "jd_line": "필수: 리스크/여신/운영리스크 4년+ · 우대: 핀테크/결제, 데이터 기반 리스크 모델, 정책 수립",
+      "must": [
+        "리스크 관리 4년 이상(신용/운영/사기 리스크 중 1개)",
+        "리스크 지표/정책 운영 경험"
+      ],
+      "preferred": [
+        "핀테크/결제/여신 경험",
+        "SQL/데이터 기반 분석",
+        "FDS/이상거래 탐지"
+      ],
+      "min_years": 4,
+      "max_years": 14,
+      "search_query": "risk manager OR 리스크관리 OR fraud OR FDS OR 운영리스크 결제",
+      "function_ids": [
+        "10",
+        "1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "company": {
+    "name": "(주)한빛정밀",
+    "type": "for-profit",
+    "size_band": "1000+",
+    "industry_note": "금속·소재 제조 대기업, 직원 3,200명, 상장사",
+    "work_location": "경기도 평택"
+  },
+  "report": {
+    "greeting": "안녕하세요, 이번 주 경영지원 직군 후보를 공유드립니다.",
+    "subject_template": "[{month}월 {week}주차] {positions} 후보 자동추천 - 링크드인 {count}명",
+    "font_stack": "'Pretendard','맑은 고딕','Malgun Gothic',Arial,sans-serif",
+    "history_sheet_url": "https://<회사>.sharepoint.com/... (후보이력 엑셀 공유 링크)",
+    "footer": "본 메일은 LinkedIn 공개 프로필을 바탕으로 자동 작성되었으며, 연봉·거주지·지원 가능성은 추정입니다. 후보 개인정보가 포함되어 있으니 외부 공유를 삼가 주세요.<br>매주 금요일 오전 발송 · 문의: 인사팀 채용담당",
+    "per_position_target": 20
+  },
+  "recipients": {
+    "to_env": "RECRUIT_TO",
+    "cc_env": "RECRUIT_CC",
+    "_note": "실제 주소는 .env에 세미콜론(;) 구분으로. config에는 적지 않는다."
+  },
+  "search_defaults": {
+    "locations": [
+      "Seoul, South Korea",
+      "Gyeonggi, South Korea",
+      "Incheon, South Korea"
+    ],
+    "yearsOfExperienceIds": [
+      "4",
+      "5"
+    ],
+    "industry_ids": [
+      "25"
+    ],
+    "broad_pages": 2,
+    "industry_pages": 1
+  },
+  "positions": [
+    {
+      "key": "fin",
+      "title": "재무팀장",
+      "channels": [
+        "linkedin"
+      ],
+      "color_dark": "#2F4A6D",
+      "color_light": "#EEF2F7",
+      "color_line": "#DDE4EE",
+      "jd_line": "필수: 재무·회계 8년 이상, 결산·외부감사 대응 · 우대: IPO·IR, 제조업(원가관리 경험 시 업종 무관), 상장(준비)사, 체계 구축",
+      "must": [
+        "재무·회계 8년 이상",
+        "결산·외부감사 대응"
+      ],
+      "preferred": [
+        "IPO·IR",
+        "제조업",
+        "원가관리",
+        "상장(준비)사",
+        "체계 구축"
+      ],
+      "min_years": 7,
+      "max_years": 20,
+      "search_query": "재무 OR 회계 OR 원가 OR finance OR accounting OR controller",
+      "function_ids": [
+        "1",
+        "10"
+      ]
+    },
+    {
+      "key": "hr",
+      "title": "인사팀장",
+      "channels": [
+        "linkedin"
+      ],
+      "color_dark": "#2F5D50",
+      "color_light": "#EEF4F1",
+      "color_line": "#DCE8E2",
+      "jd_line": "필수: 인사기획·운영 전반 주도, 노무 법지식·리스크 대응 · 우대: 제조업 인사·노무, 평가·보상 제도 구축, 노동관서 대응",
+      "must": [
+        "인사기획·운영 전반",
+        "노무 리스크 대응"
+      ],
+      "preferred": [
+        "제조업 인사·노무",
+        "평가·보상 제도",
+        "노동관서 대응"
+      ],
+      "min_years": 7,
+      "max_years": 20,
+      "search_query": "인사 OR 노무 OR HR OR \"human resources\" OR \"labor relations\"",
+      "function_ids": [
+        "12"
+      ]
+    }
+  ]
+}

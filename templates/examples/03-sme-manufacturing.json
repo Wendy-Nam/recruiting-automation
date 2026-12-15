@@ -1,0 +1,89 @@
+{
+  "company": {
+    "name": "(주)동진테크",
+    "type": "for-profit",
+    "size_band": "50-299",
+    "industry_note": "자동차 부품 제조 중소기업, 직원 150명",
+    "work_location": "경남 창원"
+  },
+  "report": {
+    "greeting": "안녕하세요, 생산/품질 직군 후보를 공유드립니다.",
+    "subject_template": "[{month}월 {week}주차] {positions} 후보 자동추천 - {count}명",
+    "font_stack": "'Pretendard','맑은 고딕','Malgun Gothic',Arial,sans-serif",
+    "history_sheet_url": "https://<회사>.sharepoint.com/... (후보이력 엑셀 공유 링크)",
+    "footer": "본 메일은 공개 프로필/공개 목록 기반으로 자동 작성되었으며, 연봉·거주지·지원 가능성은 추정입니다. 후보 개인정보가 포함되어 있으니 외부 공유를 삼가 주세요.<br>매주 수요일 오전 발송 · 문의: 관리팀",
+    "per_position_target": 20
+  },
+  "recipients": {
+    "to_env": "RECRUIT_TO",
+    "cc_env": "RECRUIT_CC",
+    "_note": "실제 주소는 .env에 세미콜론(;) 구분으로. config에는 적지 않는다."
+  },
+  "search_defaults": {
+    "locations": [
+      "Busan, South Korea",
+      "Gyeongsangnam-do, South Korea",
+      "Ulsan, South Korea"
+    ],
+    "yearsOfExperienceIds": [
+      "3",
+      "4",
+      "5"
+    ],
+    "industry_ids": [
+      "25"
+    ],
+    "broad_pages": 1,
+    "industry_pages": 1
+  },
+  "positions": [
+    {
+      "key": "prod",
+      "title": "생산기술 매니저",
+      "channels": [
+        "jobkorea"
+      ],
+      "color_dark": "#5B4A3A",
+      "color_light": "#F5F1EE",
+      "color_line": "#E5DDD6",
+      "jd_line": "필수: 생산기술/공정개선 5년+, 제조 현장 경험 · 우대: 자동차 부품, IATF 16949, 라인 셋업/양산 안정화",
+      "must": [
+        "생산기술 또는 공정개선 5년 이상",
+        "제조 현장 경험"
+      ],
+      "preferred": [
+        "자동차 부품 산업",
+        "IATF 16949/품질시스템",
+        "라인 셋업 및 양산 안정화"
+      ],
+      "min_years": 5,
+      "max_years": 18,
+      "search_query": "생산기술 공정개선 제조 자동차부품",
+      "function_ids": []
+    },
+    {
+      "key": "qa",
+      "title": "품질보증 매니저",
+      "channels": [
+        "jobkorea"
+      ],
+      "color_dark": "#3F5A4A",
+      "color_light": "#EFF4F1",
+      "color_line": "#DCE7E0",
+      "jd_line": "필수: 품질보증/QA 5년+, 고객사 대응 · 우대: 자동차 부품, 8D/PPAP, 협력사 품질 관리",
+      "must": [
+        "품질보증/QA 5년 이상",
+        "고객사 품질 이슈 대응 경험"
+      ],
+      "preferred": [
+        "자동차 부품 품질",
+        "8D/PPAP/APQP",
+        "협력사 품질 관리"
+      ],
+      "min_years": 5,
+      "max_years": 18,
+      "search_query": "품질보증 QA 품질관리 자동차부품 PPAP",
+      "function_ids": []
+    }
+  ]
+}
